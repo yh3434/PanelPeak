@@ -2,19 +2,27 @@
 
 <img width="100%" src="../media/ko/cover.png" alt="PanelPeak · Mac 디스플레이 관리">
 
-<p align="center"><a href="https://panelpeak.pages.dev/ko/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip">↓ 범용 ZIP 다운로드</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0">v0.9.0</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/ko/download/">설치 안내</a> &nbsp;·&nbsp; <a href="#license">구매 및 활성화</a></p>
+<p align="center"><a href="https://panelpeak.pages.dev/ko/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip">↓ 범용 ZIP 다운로드</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1">v0.9.1</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/ko/download/">설치 안내</a> &nbsp;·&nbsp; <a href="#license">구매 및 활성화</a></p>
 
 # PanelPeak · Mac 디스플레이 관리
 
 메뉴 막대에서 화면별 밝기, 글자 크기, 재생률을 조절하세요. 모드를 바꾸고 15초 안에 확인하지 않으면 이전 설정으로 돌아갑니다.
 
-**공개 베타 0.9.0 (90)** · macOS 13.0+ · Apple Silicon 및 Intel · 8개 언어
+**공개 베타 0.9.1 (91)** · macOS 13.0+ · Apple Silicon 및 Intel · 8개 언어
 
 **7일 무료 체험 · 29위안 일회성 결제 · Mac 한 대당 한 번 결제**
 
 > 로컬 서명 버전이며 Apple 공증 전입니다. 처음 열기 전에 설치 안내를 읽어 주세요. [Apple 보안 안내](https://support.apple.com/ko-kr/102445)
 >
 > 범용 빌드는 macOS 13 이상용입니다. Apple Silicon에서 가상 화면 모드 변경과 복구를 시험했습니다. Intel은 빌드만 확인했습니다. 실제 모니터 백라이트, DDC/CI, HDR, 어댑터 호환성은 실기기 검증이 필요합니다.
+
+## 0.9.1 · 재시작 없이 일반 모드로 복귀
+
+정상적으로 종료한 후 다시 열 때 ‘안전 모드’가 켜지던 문제를 수정했습니다. 비정상 종료 시에는 계속 자동화 및 하드웨어 제어를 일시 정지합니다.
+
+업데이트 후에도 알림이 보이면 메뉴 막대에서 ‘빠른 조절’을 열고 ‘일반 모드로 복귀’를 클릭하세요. 기본 창 상단에도 같은 버튼이 있습니다. 현재 가상 디스플레이와 해상도는 유지되며 직접 일시 정지한 규칙도 그대로 유지됩니다.
+
+> Mac mini를 원격으로 사용한다면 이전 버전 종료 시 해당 앱에서 만든 가상 디스플레이도 닫힙니다. 다른 연결 방법이나 직접 조작할 방법을 확보한 후 종료하고 앱을 교체하세요.
 
 ## 실제 앱 화면
 
@@ -50,13 +58,13 @@
 
 [외장 화면 밝기 조절](https://panelpeak.pages.dev/ko/guides/brightness/) · [선명하게 글자 키우기](https://panelpeak.pages.dev/ko/guides/hidpi/) · [가상 화면 만들기](https://panelpeak.pages.dev/ko/guides/virtual/) · [모드 변경 후 복구](https://panelpeak.pages.dev/ko/guides/recovery/)
 
-**모드 변경 후 복구** · 모드를 시험하는 동안 Esc 또는 ‘되돌리기’를 누르세요. 화면이 보이지 않으면 케이블을 연결한 채 15초가 끝날 때까지 기다리세요. 메뉴 막대가 보이면 아이콘을 오른쪽 클릭하고 ‘화면 복구’를 선택하세요. ‘진단 및 복구’에서 화면과 복구 기록을 확인한 후 적용하세요. Shift를 누른 채 앱을 열면 자동화와 하드웨어 제어가 일시 중지됩니다. 타이머는 일부 화면 설정에만 적용됩니다. 전원, 입력 전환, 케이블은 모니터에서 직접 확인하세요.
+**모드 변경 후 복구** · 모드를 시험하는 동안 Esc 또는 ‘되돌리기’를 누르세요. 화면이 보이지 않으면 케이블을 연결한 채 15초가 끝날 때까지 기다리세요. 메뉴 막대가 보이면 아이콘을 오른쪽 클릭하고 ‘화면 복구’를 선택하세요. ‘진단 및 복구’에서 화면과 복구 기록을 확인한 후 적용하세요. Shift를 누른 채 앱을 열면 자동화와 하드웨어 제어가 일시 중지됩니다. 타이머는 일부 화면 설정에만 적용됩니다. 전원, 입력 전환, 케이블은 모니터에서 직접 확인하세요. 화면이 정상으로 보이면 ‘빠른 조절’에서 ‘일반 모드로 복귀’를 클릭하세요. 설정을 읽지 못하면 먼저 백업을 복원하거나 유효한 설정 파일을 가져오세요.
 
 ## PanelPeak 다운로드 및 설치
 
-[PanelPeak-0.9.0-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip) · 6839573 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/SHA256SUMS.txt) · [릴리스 노트](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0)
+[PanelPeak-0.9.1-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip) · 6880967 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/SHA256SUMS.txt) · [릴리스 노트](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1)
 
-SHA-256  `a61e0f6a4fdf79e5be863c6c694aea6f8948917bf15497769e9728a361099eed`
+SHA-256  `0b14060f6fc4f84976f61826c8f3c03f504535e1543b7f17b702d19e6a32d5d8`
 
 ZIP과 체크섬 파일을 같은 폴더에 저장합니다. 해당 폴더에서 터미널을 열고 아래 명령을 실행하세요. 파일명 옆에 OK가 나타나야 합니다. 실패하면 설치를 중지하세요.
 

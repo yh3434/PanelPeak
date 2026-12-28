@@ -2,19 +2,27 @@
 
 <img width="100%" src="../media/fr/cover.png" alt="PanelPeak · Gestion des écrans sur Mac">
 
-<p align="center"><a href="https://panelpeak.pages.dev/fr/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip">↓ Télécharger le ZIP Universal</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0">v0.9.0</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/fr/download/">Installation</a> &nbsp;·&nbsp; <a href="#license">Achat et activation</a></p>
+<p align="center"><a href="https://panelpeak.pages.dev/fr/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip">↓ Télécharger le ZIP Universal</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1">v0.9.1</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/fr/download/">Installation</a> &nbsp;·&nbsp; <a href="#license">Achat et activation</a></p>
 
 # PanelPeak · Gestion des écrans sur Mac
 
 Réglez la luminosité, la taille du texte et la fréquence de chaque écran depuis la barre des menus. Sans confirmation, le mode précédent revient après 15 secondes.
 
-**Bêta publique 0.9.0 (90)** · macOS 13.0+ · Puce Apple et Intel · 8 langues
+**Bêta publique 0.9.1 (91)** · macOS 13.0+ · Puce Apple et Intel · 8 langues
 
 **7 jours d’essai gratuit · 29 CNY en une fois · Un achat par Mac**
 
 > Signature ad hoc, sans notarisation Apple. Lisez les consignes avant la première ouverture. [Conseils de sécurité Apple](https://support.apple.com/fr-fr/102445)
 >
 > La version Universal vise macOS 13 ou ultérieur. Le changement et la restauration des modes virtuels ont été testés sur puce Apple. Seule la compilation a été vérifiée pour Intel. Rétroéclairage, DDC/CI, HDR et adaptateurs restent à tester sur matériel réel.
+
+## 0.9.1 · Reprendre en mode normal sans redémarrer
+
+Nous avons corrigé le passage intempestif en « Mode sans échec » après une fermeture normale. En cas de fermeture imprévue, les automatisations et les commandes matérielles restent suspendues.
+
+Si l’avertissement apparaît après la mise à jour, ouvrez « Accès rapide » dans la barre des menus et cliquez sur « Revenir au mode normal ». Ce bouton figure aussi en haut de la fenêtre principale. Les écrans virtuels et les résolutions restent en place. Les règles suspendues manuellement le restent.
+
+> Vous utilisez un Mac mini à distance ? Quitter l’ancienne version ferme ses écrans virtuels. Prévoyez une autre connexion ou un accès direct au Mac avant de quitter et de remplacer l’app.
 
 ## Dans PanelPeak
 
@@ -50,13 +58,13 @@ Créez un bureau distinct pour vos présentations. Sur un écran secondaire comp
 
 [Régler un écran externe](https://panelpeak.pages.dev/fr/guides/brightness/) · [Agrandir le texte sans flou](https://panelpeak.pages.dev/fr/guides/hidpi/) · [Créer un écran virtuel](https://panelpeak.pages.dev/fr/guides/virtual/) · [Revenir au mode précédent](https://panelpeak.pages.dev/fr/guides/recovery/)
 
-**Revenir au mode précédent** · Pendant l’essai, appuyez sur Échap ou cliquez sur « Rétablir ». Si l’écran devient noir, laissez les câbles branchés et attendez la fin des 15 secondes. Si la barre des menus reste visible, faites un clic droit sur l’icône et choisissez « Récupérer ». Vérifiez les écrans et l’historique dans « Diagnostic et restauration » avant de restaurer. Lancez l’app en maintenant Maj pour suspendre automatisation et commandes matérielles. Le délai ne couvre que certains réglages d’affichage. Vérifiez l’alimentation, l’entrée et les câbles sur le moniteur.
+**Revenir au mode précédent** · Pendant l’essai, appuyez sur Échap ou cliquez sur « Rétablir ». Si l’écran devient noir, laissez les câbles branchés et attendez la fin des 15 secondes. Si la barre des menus reste visible, faites un clic droit sur l’icône et choisissez « Récupérer ». Vérifiez les écrans et l’historique dans « Diagnostic et restauration » avant de restaurer. Lancez l’app en maintenant Maj pour suspendre automatisation et commandes matérielles. Le délai ne couvre que certains réglages d’affichage. Vérifiez l’alimentation, l’entrée et les câbles sur le moniteur. Une fois l’affichage vérifié, cliquez sur « Revenir au mode normal » dans « Accès rapide ». Si les réglages sont illisibles, restaurez d’abord une sauvegarde ou importez un fichier de réglages valide.
 
 ## Télécharger et installer PanelPeak
 
-[PanelPeak-0.9.0-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip) · 6839573 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/SHA256SUMS.txt) · [Notes de version](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0)
+[PanelPeak-0.9.1-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip) · 6880967 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/SHA256SUMS.txt) · [Notes de version](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1)
 
-SHA-256  `a61e0f6a4fdf79e5be863c6c694aea6f8948917bf15497769e9728a361099eed`
+SHA-256  `0b14060f6fc4f84976f61826c8f3c03f504535e1543b7f17b702d19e6a32d5d8`
 
 Enregistrez le ZIP et le fichier de contrôle ensemble. Ouvrez Terminal dans ce dossier et exécutez la commande. Vérifiez la mention OK à côté du nom. En cas d’échec, arrêtez l’installation.
 

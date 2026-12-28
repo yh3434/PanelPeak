@@ -2,19 +2,27 @@
 
 <img width="100%" src="../media/zh-Hant/cover.png" alt="PanelPeak · Mac 多螢幕管理工具">
 
-<p align="center"><a href="https://panelpeak.pages.dev/zh-tw/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip">↓ 下載通用版 ZIP</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0">v0.9.0</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/zh-tw/download/">安裝說明</a> &nbsp;·&nbsp; <a href="#license">購買與啟用</a></p>
+<p align="center"><a href="https://panelpeak.pages.dev/zh-tw/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip">↓ 下載通用版 ZIP</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1">v0.9.1</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/zh-tw/download/">安裝說明</a> &nbsp;·&nbsp; <a href="#license">購買與啟用</a></p>
 
 # PanelPeak · Mac 多螢幕管理工具
 
 在選單列分別調整內建與外接螢幕的亮度、字級與更新率。切換模式後試用 15 秒，未確認就自動復原。
 
-**公開測試版 0.9.0 (90)** · macOS 13.0+ · Apple 晶片及 Intel · 八種語言
+**公開測試版 0.9.1 (91)** · macOS 13.0+ · Apple 晶片及 Intel · 八種語言
 
 **免費試用 7 天 · 人民幣 29 元買斷 · 每台 Mac 一次付費**
 
 > 本機簽署，尚未公證。初次開啟前請參閱安裝說明。 [Apple 安全說明](https://support.apple.com/zh-tw/102445)
 >
 > 通用套件適用於 macOS 13 以上。已在 Apple 晶片 Mac 驗證虛擬螢幕切換模式與還原。Intel 僅驗證建置。實體螢幕背光、DDC/CI、HDR 與轉接器相容性仍待實機測試。
+
+## 0.9.1 · 安全啟動後可直接恢復正常模式
+
+修正正常結束後再次開啟卻進入「安全啟動」的問題。異常結束後仍會暫停自動化與硬體控制。
+
+從舊版升級後，若仍看到提示，請在選單列開啟「快調」，按一下「恢復正常模式」。控制台頂端也有此按鈕。無須重新啟動，目前的虛擬螢幕和解析度維持不變，手動暫停的規則也會保持暫停。
+
+> 遠端使用 Mac mini 時，結束舊版會關閉它建立的虛擬螢幕。請先確認有備用連線或能直接操作該 Mac，再結束並覆蓋安裝。
 
 ## 看看實際介面
 
@@ -50,13 +58,13 @@
 
 [調整外接螢幕亮度](https://panelpeak.pages.dev/zh-tw/guides/brightness/) · [放大字級，保持清晰](https://panelpeak.pages.dev/zh-tw/guides/hidpi/) · [建立虛擬桌面](https://panelpeak.pages.dev/zh-tw/guides/virtual/) · [切錯模式如何還原](https://panelpeak.pages.dev/zh-tw/guides/recovery/)
 
-**切錯模式如何還原** · 試用顯示模式時，按 Esc 或點「復原」。若看不到畫面，請先保持纜線連接，等待 15 秒倒數結束。 若仍看得到選單列，請右鍵點圖示，選「找回螢幕」。在「診斷與復原」核對辨識結果與還原紀錄，確認目標再操作。 按住 Shift 啟動 App 可暫停自動化和硬體通道。倒數只保護指定顯示設定，無法復原斷電、切換輸入來源或拔線。必要時請用螢幕實體按鍵。
+**切錯模式如何還原** · 試用顯示模式時，按 Esc 或點「復原」。若看不到畫面，請先保持纜線連接，等待 15 秒倒數結束。 若仍看得到選單列，請右鍵點圖示，選「找回螢幕」。在「診斷與復原」核對辨識結果與還原紀錄，確認目標再操作。 按住 Shift 啟動 App 可暫停自動化和硬體通道。倒數只保護指定顯示設定，無法復原斷電、切換輸入來源或拔線。必要時請用螢幕實體按鍵。 確認畫面正常後，在「快調」中按一下「恢復正常模式」。若無法讀取設定，請先還原備份或匯入有效的設定。
 
 ## 下載與安裝 PanelPeak
 
-[PanelPeak-0.9.0-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip) · 6839573 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/SHA256SUMS.txt) · [版本說明](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0)
+[PanelPeak-0.9.1-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip) · 6880967 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/SHA256SUMS.txt) · [版本說明](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1)
 
-SHA-256  `a61e0f6a4fdf79e5be863c6c694aea6f8948917bf15497769e9728a361099eed`
+SHA-256  `0b14060f6fc4f84976f61826c8f3c03f504535e1543b7f17b702d19e6a32d5d8`
 
 將 ZIP 和校驗檔放在同一資料夾。從該資料夾開啟終端機，執行下方指令。檔名旁應顯示 OK。若失敗，請停止安裝。
 

@@ -2,19 +2,27 @@
 
 <img width="100%" src="../media/en/cover.png" alt="PanelPeak · Display controls for Mac">
 
-<p align="center"><a href="https://panelpeak.pages.dev/en/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip">↓ Download Universal ZIP</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0">v0.9.0</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/en/download/">How to install</a> &nbsp;·&nbsp; <a href="#license">Buy &amp; Activate</a></p>
+<p align="center"><a href="https://panelpeak.pages.dev/en/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip">↓ Download Universal ZIP</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1">v0.9.1</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/en/download/">How to install</a> &nbsp;·&nbsp; <a href="#license">Buy &amp; Activate</a></p>
 
 # PanelPeak · Display controls for Mac
 
 Adjust brightness, text size and refresh rate for each Mac display. Try a mode for 15 seconds. Leave it unconfirmed and it switches back.
 
-**Public beta 0.9.0 (90)** · macOS 13.0+ · Apple silicon and Intel · 8 languages
+**Public beta 0.9.1 (91)** · macOS 13.0+ · Apple silicon and Intel · 8 languages
 
 **7-day free trial · CNY 29 once · One payment per Mac**
 
 > Ad hoc signed and not notarized. Read the installation notes before opening. [Apple’s security guide](https://support.apple.com/en-us/102445)
 >
 > The Universal build targets macOS 13 or later. Switching and restoring virtual modes was tested on Apple silicon. Intel has build verification only. Physical backlight, DDC/CI, HDR and adapter compatibility still need hardware testing.
+
+## 0.9.1 · Return to normal mode without restarting
+
+Fixed an issue that could trigger Safe Start after a normal quit. PanelPeak still pauses automation and hardware controls after an unexpected exit.
+
+If you see the warning after upgrading, open the Quick panel from the menu bar and click “Restore Normal Mode”. The same button appears at the top of the main window. Virtual displays and resolutions stay in place, and manually paused rules stay paused.
+
+> Using a Mac mini remotely? Quitting the old version closes its virtual displays. Make sure you have another way to connect or local access before you quit and replace the app.
 
 ## Inside PanelPeak
 
@@ -50,13 +58,13 @@ Create a separate desktop for presenting or sharing. On compatible secondary dis
 
 [Adjust an external display](https://panelpeak.pages.dev/en/guides/brightness/) · [Make text larger and sharper](https://panelpeak.pages.dev/en/guides/hidpi/) · [Create a virtual display](https://panelpeak.pages.dev/en/guides/virtual/) · [Recover after a mode switch](https://panelpeak.pages.dev/en/guides/recovery/)
 
-**Recover after a mode switch** · During a mode trial, press Esc or click “Revert”. If the picture goes black, keep the cables connected and let the 15-second timer expire. If a menu bar is visible, right-click the icon and choose “Recover”. Review display identities and recovery history in “Diagnostics & recovery” before applying a saved configuration. Hold Shift when launching the app to pause automation and hardware controls. The timer protects specific display changes only. If the monitor lost power, switched inputs or was unplugged, use its own controls and check the cables.
+**Recover after a mode switch** · During a mode trial, press Esc or click “Revert”. If the picture goes black, keep the cables connected and let the 15-second timer expire. If a menu bar is visible, right-click the icon and choose “Recover”. Review display identities and recovery history in “Diagnostics & recovery” before applying a saved configuration. Hold Shift when launching the app to pause automation and hardware controls. The timer protects specific display changes only. If the monitor lost power, switched inputs or was unplugged, use its own controls and check the cables. Once the picture looks right, click “Restore Normal Mode” in the Quick panel. If settings cannot be read, restore a backup or import a valid settings file first.
 
 ## Download and install PanelPeak
 
-[PanelPeak-0.9.0-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip) · 6839573 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/SHA256SUMS.txt) · [Release notes](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0)
+[PanelPeak-0.9.1-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip) · 6880967 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/SHA256SUMS.txt) · [Release notes](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1)
 
-SHA-256  `a61e0f6a4fdf79e5be863c6c694aea6f8948917bf15497769e9728a361099eed`
+SHA-256  `0b14060f6fc4f84976f61826c8f3c03f504535e1543b7f17b702d19e6a32d5d8`
 
 Save the ZIP and checksum file together. Open Terminal in that folder and run the command below. Look for OK next to the filename. Stop if verification fails.
 

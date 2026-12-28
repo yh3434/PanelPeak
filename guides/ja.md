@@ -2,19 +2,27 @@
 
 <img width="100%" src="../media/ja/cover.png" alt="PanelPeak · Mac のディスプレイ管理">
 
-<p align="center"><a href="https://panelpeak.pages.dev/ja/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip">↓ ユニバーサル ZIP を入手</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0">v0.9.0</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/ja/download/">インストール方法</a> &nbsp;·&nbsp; <a href="#license">購入と認証</a></p>
+<p align="center"><a href="https://panelpeak.pages.dev/ja/">PanelPeak ↗</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip">↓ ユニバーサル ZIP を入手</a> &nbsp;·&nbsp; <a href="https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1">v0.9.1</a> &nbsp;·&nbsp; <a href="https://panelpeak.pages.dev/ja/download/">インストール方法</a> &nbsp;·&nbsp; <a href="#license">購入と認証</a></p>
 
 # PanelPeak · Mac のディスプレイ管理
 
 メニューバーから内蔵画面と外部ディスプレイの明るさ、文字サイズ、リフレッシュレートを調整。モード切替は 15 秒以内に確定しなければ元に戻ります。
 
-**公開ベータ版 0.9.0 (90)** · macOS 13.0+ · Apple シリコンと Intel · 8 言語
+**公開ベータ版 0.9.1 (91)** · macOS 13.0+ · Apple シリコンと Intel · 8 言語
 
 **7 日間無料 · 29 人民元の買い切り · Mac 1 台ごとの買い切り**
 
 > 一時署名済み、未公証です。初回起動前にインストール方法をご確認ください。 [Apple のセキュリティ情報](https://support.apple.com/ja-jp/102445)
 >
 > ユニバーサル版は macOS 13 以降が対象です。Apple シリコン搭載 Mac で仮想画面の変更と復元を確認しました。Intel はビルドのみ確認済みです。実機のバックライト、DDC/CI、HDR とアダプタの互換性は未検証です。
+
+## 0.9.1 · 再起動せずに通常モードに戻れます
+
+正常に終了した後、次回の起動時に「セーフモード」になることがある問題を修正しました。異常終了後は引き続き自動化とハードウェア制御を一時停止します。
+
+アップデート後も警告が表示される場合は、メニューバーの「クイック調整」を開き、「通常モードに戻す」をクリックしてください。メインウインドウの上部からも操作できます。仮想ディスプレイと解像度はそのまま維持され、手動で停止したルールも再開されません。
+
+> Mac mini をリモートでお使いの場合、旧版を終了すると作成した仮想ディスプレイも閉じます。別の接続手段か本体を直接操作する方法を確保してから、旧版を終了してアプリを置き換えてください。
 
 ## 実際の画面を見る
 
@@ -50,13 +58,13 @@ Mac アプリの画面です。ディスプレイと数値はサンプルです�
 
 [外付け画面の明るさを調整](https://panelpeak.pages.dev/ja/guides/brightness/) · [文字を大きく鮮明にする](https://panelpeak.pages.dev/ja/guides/hidpi/) · [仮想画面を作成](https://panelpeak.pages.dev/ja/guides/virtual/) · [モード変更後に復元する](https://panelpeak.pages.dev/ja/guides/recovery/)
 
-**モード変更後に復元する** · モード試用中は Esc または「元に戻す」で戻ります。映像が消えたらケーブルを抜かずに 15 秒の終了を待ちます。 メニューバーが見える場合はアイコンを右クリックして「画面を復旧」。復元する前に「診断と復元」で画面の識別と復元履歴を確認します。 Shift を押して起動すると自動化とハードウェア制御を一時停止します。タイマーが保護するのは対象の表示設定だけです。電源、入力切替や配線は本体で確認してください。
+**モード変更後に復元する** · モード試用中は Esc または「元に戻す」で戻ります。映像が消えたらケーブルを抜かずに 15 秒の終了を待ちます。 メニューバーが見える場合はアイコンを右クリックして「画面を復旧」。復元する前に「診断と復元」で画面の識別と復元履歴を確認します。 Shift を押して起動すると自動化とハードウェア制御を一時停止します。タイマーが保護するのは対象の表示設定だけです。電源、入力切替や配線は本体で確認してください。 表示が正常であることを確認し、「クイック調整」の「通常モードに戻す」をクリックします。設定を読み込めない場合は、先にバックアップを復元するか、有効な設定ファイルを読み込んでください。
 
 ## PanelPeak のダウンロードとインストール
 
-[PanelPeak-0.9.0-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/PanelPeak-0.9.0-Universal.zip) · 6839573 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.0/SHA256SUMS.txt) · [リリースノート](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.0)
+[PanelPeak-0.9.1-Universal.zip](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/PanelPeak-0.9.1-Universal.zip) · 6880967 bytes · [SHA256SUMS.txt](https://github.com/yh3434/PanelPeak/releases/download/v0.9.1/SHA256SUMS.txt) · [リリースノート](https://github.com/yh3434/PanelPeak/releases/tag/v0.9.1)
 
-SHA-256  `a61e0f6a4fdf79e5be863c6c694aea6f8948917bf15497769e9728a361099eed`
+SHA-256  `0b14060f6fc4f84976f61826c8f3c03f504535e1543b7f17b702d19e6a32d5d8`
 
 ZIP とチェックサムを同じフォルダに保存。そこでターミナルを開いて次のコマンドを実行し、ファイル名の横の OK を確認します。失敗したらインストールを中止してください。
 
